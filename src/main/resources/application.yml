@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: kaleidoscope
+  ai:
+    ollama:
+      chat:
+        options:
+          model: ${chat.model:llama3.2:3b}
+      embedding:
+        options:
+          model: ${embedding.model:all-minilm:22m}
